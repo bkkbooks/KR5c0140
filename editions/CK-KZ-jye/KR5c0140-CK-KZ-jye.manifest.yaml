@@ -1,0 +1,182 @@
+canonical_identifier: bkk:krp/KR5c0140/CK-KZ-jye/v1
+canonical_location: https://kanripo.org/bkk/KR5c0140/CK-KZ-jye/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 通玄真經(一)
+  date: '2015-08-29 00:47:24.190211'
+  source:
+    repository: kanripo
+    path: KR5c0140
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: CK-KZ-jye
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0140_000-CK-KZ-jye.yaml, hash: 'sha256:ca79f9de2cadb0fe4ab2f6d2748c1aca2ca0095d164f4bc42af249e3c9654f29'}
+  - {seq: 1, filename: KR5c0140_001-CK-KZ-jye.yaml, hash: 'sha256:01b4627596f7b1f9e4ebf7c079c3697c2a5dc401c5645b5e2476f563fa20830f'}
+  - {seq: 2, filename: KR5c0140_002-CK-KZ-jye.yaml, hash: 'sha256:39b1d0407b5897df3ab09cea2f7527dfd66d3eb8a892c254820557cace43b784'}
+  - {seq: 3, filename: KR5c0140_003-CK-KZ-jye.yaml, hash: 'sha256:aec41b4e367bacfa23a203addcf0456a9d8fc0dd39a1da775c866e7293d2c7c4'}
+  - {seq: 4, filename: KR5c0140_004-CK-KZ-jye.yaml, hash: 'sha256:63b102b990ae724d2cc983499c6df073fdc427ed18673923cee18a9f9d484ae6'}
+  - {seq: 5, filename: KR5c0140_005-CK-KZ-jye.yaml, hash: 'sha256:54974d5246d4d91ccfceb3d628bef6cb90c8f9c6c51f3d42e1a98669de88ac4c'}
+  - {seq: 6, filename: KR5c0140_006-CK-KZ-jye.yaml, hash: 'sha256:442c4336dd8410848dcdf10cb373f51fb35521732dbde62125e927ab4ecb74a3'}
+  - {seq: 7, filename: KR5c0140_007-CK-KZ-jye.yaml, hash: 'sha256:818374ab2ccd4ecc153b330862b985fdc0b8588125974300723b55ca39fdcdaa'}
+  - {seq: 8, filename: KR5c0140_008-CK-KZ-jye.yaml, hash: 'sha256:8dd5319ef3f41e181057ad7c9daf02608e91cc2ee2e27190c281fed255fc3281'}
+  - {seq: 9, filename: KR5c0140_009-CK-KZ-jye.yaml, hash: 'sha256:edf7224200ff45eff1a43e56982193a05947aec78bb7980feb41a18b5fea748b'}
+  - {seq: 10, filename: KR5c0140_010-CK-KZ-jye.yaml, hash: 'sha256:c0b5174a682da4604a0c954950898e6a8ff3abdc42b9ee5b133889b016d651d9'}
+  - {seq: 11, filename: KR5c0140_011-CK-KZ-jye.yaml, hash: 'sha256:7439872673a368b02be71abdce6eedfaf14f1270be40f7771d1b2223908d98e2'}
+  - {seq: 12, filename: KR5c0140_012-CK-KZ-jye.yaml, hash: 'sha256:26ae15dfcbd49b0206a35d9ac0246f61ac04a5b0dc55e34614706919ad1ce54b'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0140_000-CK-KZ-jye.markers.yaml, hash: 'sha256:63be1412e503aeca47a4606dd7e9f9c3ff23b907e8267b0361f423e2ab42d9d7'}
+  - {seq: 1, role: markers, filename: assets/KR5c0140_001-CK-KZ-jye.markers.yaml, hash: 'sha256:adcf756a5d9fe955b95f2e9243639d7411f6f9e697d5ca88119ccba0fcf94790'}
+  - {seq: 2, role: markers, filename: assets/KR5c0140_002-CK-KZ-jye.markers.yaml, hash: 'sha256:5a76576a15b985755af00ce68ccff9e39a66802543e7bed3637507a9a3ee0a31'}
+  - {seq: 3, role: markers, filename: assets/KR5c0140_003-CK-KZ-jye.markers.yaml, hash: 'sha256:d04f4bf2118c112cd236ebabe53d204ef5bea7c0bac0674fa3449ebf0fb3191f'}
+  - {seq: 4, role: markers, filename: assets/KR5c0140_004-CK-KZ-jye.markers.yaml, hash: 'sha256:79b66f528becaa95767f8e3bba5dc639d8515df90460d0aae4d1cb05cb1caea6'}
+  - {seq: 5, role: markers, filename: assets/KR5c0140_005-CK-KZ-jye.markers.yaml, hash: 'sha256:fa659560dd1a8d367a5aa8ec1e68ddf53df88532131a6ee3028b00f285be45a4'}
+  - {seq: 6, role: markers, filename: assets/KR5c0140_006-CK-KZ-jye.markers.yaml, hash: 'sha256:c9b9cf639bda38ac1ff8848195b69d51b910534259ec4284e2c39ba619afa417'}
+  - {seq: 7, role: markers, filename: assets/KR5c0140_007-CK-KZ-jye.markers.yaml, hash: 'sha256:36cfae6a01943f4857fb1aa2af06f288393fcf26ba7deeee1329140990df4012'}
+  - {seq: 8, role: markers, filename: assets/KR5c0140_008-CK-KZ-jye.markers.yaml, hash: 'sha256:3104135978dd4e26653523d440e26e126f52295cc1f7ebb0fbf454679aec2fb9'}
+  - {seq: 9, role: markers, filename: assets/KR5c0140_009-CK-KZ-jye.markers.yaml, hash: 'sha256:bcddd63bdabae4c18f672709ac962680ece4144970cbe4a84b2b33928a5d9716'}
+  - {seq: 10, role: markers, filename: assets/KR5c0140_010-CK-KZ-jye.markers.yaml, hash: 'sha256:ad9b9872f30afac6acff13d9b9c61368dff21a98179f26c8ad8cf86d5cc44ef3'}
+  - {seq: 11, role: markers, filename: assets/KR5c0140_011-CK-KZ-jye.markers.yaml, hash: 'sha256:e76fdcc7ebb3c7e6c73c6acb159952c6ba9734f022ca7e9747090be4e704d2ee'}
+  - {seq: 12, role: markers, filename: assets/KR5c0140_012-CK-KZ-jye.markers.yaml, hash: 'sha256:5cd838dae1a9ae9bc19aca8843b1bca45ec76c8c9b04c4fb8c27555d4fd90c3d'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0140_CK-KZ-jye_000-h1
+    span:
+    - body
+    - 0
+    - 432
+  label: 通玄眞經序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR5c0140_CK-KZ-jye_001-h2
+    span:
+    - body
+    - 0
+    - 6924
+  label: 道原(且物之爲貴莫先於人然不能定心猨而朗照裂愛網於通津¶遂使性隨欲遷生與物化至人衰之故述　　大道之原特標眾篇之首俾尋¶原以階道方觸事而即眞豈不有以者哉)
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5c0140_CK-KZ-jye_002-h1
+    span:
+    - body
+    - 0
+    - 6480
+  label: 精誠(精者明也誠者信也誠者天之性也精者人之明也誠以志之¶明以辯之非天下至誠安能盡人物之性¶　　合天地之德故曰不精不誠不能動人斯之謂也)
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR5c0140_CK-KZ-jye_003-h1
+    span:
+    - body
+    - 0
+    - 6388
+  label: 九守(此篇有九目故曰九守九者易之數終明極則變變則乖道守¶之者居亢龍無悔可越三清之表忽之者　　則牝馬不利將淪九幽之下固¶宜守道不可失常也)
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR5c0140_CK-KZ-jye_004-h1
+    span:
+    - body
+    - 0
+    - 5324
+  label: 符言(符者契也言者理也故因言契理之微悟道忘言之妙可謂奥¶矣)
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR5c0140_CK-KZ-jye_005-h2
+    span:
+    - body
+    - 0
+    - 6298
+  label: 道德(此篇上問道德下反禮智雖前篇具明今更起問以其玄與故¶宜精審將成後學悟道之由)
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR5c0140_CK-KZ-jye_006-h1
+    span:
+    - body
+    - 0
+    - 6420
+  label: 上德(上德謂當時之君有德者也夫三代之道廢五霸之德衰故宜¶修德以匡天下有功可見有德可尊故曰　　上德者也)
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR5c0140_CK-KZ-jye_007-h1
+    span:
+    - body
+    - 0
+    - 5815
+  label: 微明(道周象外謂之微德隱冥中謂之明是知非微无以究其宗非¶明无以契其旨微明之義體用而然也)
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR5c0140_CK-KZ-jye_008-h1
+    span:
+    - body
+    - 0
+    - 5556
+  label: 自然(自然葢道之絶稱不知而然亦非不然萬物皆然不得不然然¶而自然非有能然无所因寄故曰自然也)
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR5c0140_CK-KZ-jye_009-h2
+    span:
+    - body
+    - 0
+    - 5235
+  label: 下德(時有澆醨故德有上下不世之君以顯有德非謂至德故曰下¶德也)
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR5c0140_CK-KZ-jye_010-h1
+    span:
+    - body
+    - 0
+    - 4482
+  label: 上仁(上德者天下歸之上仁者海內歸之上義者一國歸之上禮者¶一鄉歸之無此四者則民不歸也自上仁　　　　已下不注篇首義類此也)
+  type: section
+  level: 2
+- ref:
+    seq: 11
+    marker_id: KR5c0140_CK-KZ-jye_011-h1
+    span:
+    - body
+    - 0
+    - 4598
+  label: 上義
+  type: section
+  level: 2
+- ref:
+    seq: 12
+    marker_id: KR5c0140_CK-KZ-jye_012-h1
+    span:
+    - body
+    - 0
+    - 3816
+  label: 上禮
+  type: section
+  level: 2
+hash: sha256:06f9697ee3ae33737478bd753c52c49e3a2b80fc2e5f29062ff98e8a9cb7d20b

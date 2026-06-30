@@ -1,0 +1,23 @@
+canonical_identifier: bkk:krp/KR5c0140/SBCK/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 通玄真經(一)
+  edition:
+    short: SBCK
+    label: 【四部叢刊】
+  date: '2015-08-29 00:47:24.190211'
+  source:
+    repository: kanripo
+    path: KR5c0140/KR5c0140_000.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+hash: sha256:a1ea40d5e611a3b333e22df31450c1015f68b790ac18ac6115a69a77c0527eb9

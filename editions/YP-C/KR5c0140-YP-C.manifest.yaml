@@ -1,0 +1,183 @@
+canonical_identifier: bkk:krp/KR5c0140/YP-C/v1
+canonical_location: https://kanripo.org/bkk/KR5c0140/YP-C/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 通玄真經(一)
+  date: '2015-08-29 00:47:24.190211'
+  source:
+    repository: kanripo
+    path: KR5c0140
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: YP-C
+    label: 【原版道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0140_000-YP-C.yaml, hash: 'sha256:0384857ae2e81b566ad3b70373cbcbd540961ae9f1676765e259325173a5a949'}
+  - {seq: 1, filename: KR5c0140_001-YP-C.yaml, hash: 'sha256:8874a9b59c9541ec878aa70abf09108738858b02f09ee96f25cf733f5fbe9253'}
+  - {seq: 2, filename: KR5c0140_002-YP-C.yaml, hash: 'sha256:4cd735bae0ba478c8d403ec2994a9168083b39ec833e7951e04c92b9b0f6824d'}
+  - {seq: 3, filename: KR5c0140_003-YP-C.yaml, hash: 'sha256:bfeaf5daf7f4822c0239631cac9e2674c9b98b3b39996af0a9dd9d30ab554169'}
+  - {seq: 4, filename: KR5c0140_004-YP-C.yaml, hash: 'sha256:764b544cdc6020e40eb3b161af1b3270830e9ee3ddd7c6b8c682284d82338f4e'}
+  - {seq: 5, filename: KR5c0140_005-YP-C.yaml, hash: 'sha256:039db83486b92c809bc74718336a736b27583899b6f8421f111e382fd03be8ef'}
+  - {seq: 6, filename: KR5c0140_006-YP-C.yaml, hash: 'sha256:265dc9ea8068fadd9a542842d548af030da0f739916556c897e2584d13b2b601'}
+  - {seq: 7, filename: KR5c0140_007-YP-C.yaml, hash: 'sha256:075e3d70b7ed1005016aefe3e0745ca21bb99803c6e32023b430bef35014fc8f'}
+  - {seq: 8, filename: KR5c0140_008-YP-C.yaml, hash: 'sha256:9b2083c2ba256e65060021702781ba65c6f82d059a54a3ff3af1e2b05cadb3b1'}
+  - {seq: 9, filename: KR5c0140_009-YP-C.yaml, hash: 'sha256:bad7872bbedde46b314969af8c8414c2a0bf0f075cc106fca819ce5cf11f42d4'}
+  - {seq: 10, filename: KR5c0140_010-YP-C.yaml, hash: 'sha256:ecb322d82d767161046de2ed42563c106971a2cc90c1388880ffc803345290eb'}
+  - {seq: 11, filename: KR5c0140_011-YP-C.yaml, hash: 'sha256:91e9abc672ddc3a0999479ed1a66d9f97af612c02e1eb301cb4684882718da03'}
+  - {seq: 12, filename: KR5c0140_012-YP-C.yaml, hash: 'sha256:f2697f1959388998d1e622f3002ead214f896c3bde8915791433eb5e67275be5'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0140_000-YP-C.markers.yaml, hash: 'sha256:2462a1b3d6e4637cbfe46a76e19301abed11f555eb41054600434be8cdaea1ad'}
+  - {seq: 1, role: markers, filename: assets/KR5c0140_001-YP-C.markers.yaml, hash: 'sha256:738d8c680bb469171a9cee955a2654d048fda56885e3c1cfc59c5d52701ff90c'}
+  - {seq: 2, role: markers, filename: assets/KR5c0140_002-YP-C.markers.yaml, hash: 'sha256:c93d5ad542e0393bf167f9e113dd5bbdb1bd645211b2c9580aa63dc4812d78bb'}
+  - {seq: 3, role: markers, filename: assets/KR5c0140_003-YP-C.markers.yaml, hash: 'sha256:44fa48ddf6da7912cafc94877c1f33ed07351c2bcf2a4d4c2d879db164626262'}
+  - {seq: 4, role: markers, filename: assets/KR5c0140_004-YP-C.markers.yaml, hash: 'sha256:0aa3551a809376fd467cf5618159894189c63ac0a6c6302248c59576057f939b'}
+  - {seq: 5, role: markers, filename: assets/KR5c0140_005-YP-C.markers.yaml, hash: 'sha256:16822f3a663aa0f632b2523eba0b610d01c8b599e56d594edb1f51bd49a080e1'}
+  - {seq: 6, role: markers, filename: assets/KR5c0140_006-YP-C.markers.yaml, hash: 'sha256:93fe77bc985f6bc6ec607515b134a88b8ea7ab4370ca80f72acc701c7fd98328'}
+  - {seq: 7, role: markers, filename: assets/KR5c0140_007-YP-C.markers.yaml, hash: 'sha256:2324a68d58a592004f7e49212dc3780f04244e8deee97fdbf6b2e205c08921da'}
+  - {seq: 8, role: markers, filename: assets/KR5c0140_008-YP-C.markers.yaml, hash: 'sha256:67958c6b53f7fe6bd4041fc628ad4dd804232bcbb566030ec53d0b3a34a07adf'}
+  - {seq: 9, role: markers, filename: assets/KR5c0140_009-YP-C.markers.yaml, hash: 'sha256:c5c3bf57b2521ab35231723510d2add1be10138ad023706cb87f5a44b2d9b00c'}
+  - {seq: 10, role: markers, filename: assets/KR5c0140_010-YP-C.markers.yaml, hash: 'sha256:8971698f282cfe098cbdddd032ec66e965f9493093f21cadb78a3e80cdcd522a'}
+  - {seq: 11, role: markers, filename: assets/KR5c0140_011-YP-C.markers.yaml, hash: 'sha256:b264f319311fcff02a7884b4b15c2ca4a8880442da7bf558f8bb26bb6ef7d283'}
+  - {seq: 12, role: markers, filename: assets/KR5c0140_012-YP-C.markers.yaml, hash: 'sha256:cf567d1827cebf51f055fb21a64ac751d1fef89af75fdc26e129bdb056f3443f'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0140_YP-C_10nueji-06-0079b
+    span:
+    - body
+    - 0
+    - 437
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR5c0140_YP-C_10nueji-05-0002a
+    span:
+    - body
+    - 0
+    - 7006
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5c0140_YP-C_10nueji-05-0013b
+    span:
+    - body
+    - 0
+    - 6539
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR5c0140_YP-C_10nueji-05-0025a
+    span:
+    - body
+    - 0
+    - 6450
+  label: juan 003
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR5c0140_YP-C_10nueji-05-0036b
+    span:
+    - body
+    - 0
+    - 5351
+  label: juan 004
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR5c0140_YP-C_10nueji-05-0046b
+    span:
+    - body
+    - 0
+    - 6347
+  label: juan 005
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR5c0140_YP-C_10nueji-06-0012a
+    span:
+    - body
+    - 0
+    - 6466
+  label: juan 006
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR5c0140_YP-C_10nueji-06-0022b
+    span:
+    - body
+    - 0
+    - 5856
+  label: juan 007
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR5c0140_YP-C_10nueji-06-0033b
+    span:
+    - body
+    - 0
+    - 5598
+  label: juan 008
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR5c0140_YP-C_10nueji-06-0043b
+    span:
+    - body
+    - 0
+    - 5275
+  label: juan 009
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR5c0140_YP-C_10nueji-06-0054a
+    span:
+    - body
+    - 0
+    - 4534
+  label: juan 010
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR5c0140_YP-C_10nueji-06-0062b
+    span:
+    - body
+    - 0
+    - 4600
+  label: juan 011
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR5c0140_YP-C_10nueji-06-0072a
+    span:
+    - body
+    - 0
+    - 3818
+  label: juan 012
+  type: section
+  level: 1
+hash: sha256:2c1878b2bba5cac837c83f8d9ed53045bb35145cf063a6f49cbbd5093f2ce1d2

@@ -1,0 +1,25 @@
+canonical_identifier: bkk:krp/KR5c0140/krp/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 通玄真經序璧一大道不振其來已久微波尚存出自諸子莫不祖述道德彌縫百代文子者周平王時人也著書一十二篇史記云文子亦曰計然范蠡師之姓辛名妍字文子蔡丘濮上人其先晋公子也嘗兩遊蠡得而事之老子弟子也平王問文子曰聞子得道於老君今賢人雖有道賢人文子也而遭淫亂之世以一人之權而欲化久亂之民其能庸乎文子對曰道德匡邪以為政振亂以為理使聖德復生天下安寧要在一人故積德成王積怨成亡而堯舜以是昌桀紂以是亡平王信其言而用之時天下治然安危成敗匪降自天在乎君王任賢而已故聖人怵怵為天下孩其人同於赤子欲以興利去害而安之非欲有私已也其書上述皇王帝霸興亡之兆次叙道德禮義衰殺之由莫不上極玄機旁通庶品其㫖博而奧其辭文而真故有國者雖淫敗之俗可返朴於太素有身者而患纍之質可復至命於自然大矣哉君子不可不刳心焉洎我唐十有一葉皇帝垂衣布化均和育物柔懷庶邦殊俗一軌故在顯位者咸盡其忠慕幽居者亦安其業默希以元和四載投迹衡峯之表考室華蓋之前逮經八稔夙敦朴素之風竊味希微之㫖今未能拱默强為注釋是量天漢之高邈料滄溟之淺深者亦以自為難矣默希子序
+  hash: sha256:da4b3efc6e891a522b8f156597faa8891ca52168cef8cda26699de2e9bb93ded
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR5c0140_HFL_000-001a, image: hfl/0520/0520-004.png}
+metadata:
+  title: 通玄真經(一)
+  edition:
+    short: krp
+  base_edition: HFL
+  date: '2015-08-29 00:47:24.190211'
+  source:
+    repository: kanripo
+    path: KR5c0140/KR5c0140_000.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+hash: sha256:fa9ec6ab8da3b7e4fb59a236b1d9ee4b5427a5224961469efa3f6d48d5225c4f
