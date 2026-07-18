@@ -1301,9 +1301,10 @@ markers:
       ', id: KR5c0140_CK-KZ_004-bkkkrnewl208}
   - {type: line-break, offset: 5313, content: '', id: KR5c0140_CK-KZ_02p045a20}
   - {type: punctuation, offset: 5323, content: (, id: KR5c0140_CK-KZ_004-bkkpn239}
+  - {type: 'voice:problem', offset: 5323, length: 0, id: KR5c0140_CK-KZ_004-bkkvprob1, source: parens, bucket: body, code: unmatched-open, message: unmatched '(' at offset 5323}
   - {type: line-break, offset: 5329, content: '', id: KR5c0140_CK-KZ_02p045a21}
   - {type: 'kr:newline', offset: 5351, content: '
 
       ', id: KR5c0140_CK-KZ_004-bkkkrnewl209}
   back: []
-hash: sha256:47c9652979131c00b9f39ad882591e974a95b33cc81cd2089d065e061e199413
+hash: sha256:f43ba1c1f508e22a18d3bda92e499526a3360899642b60df91ecf4d0d39f5ad1
