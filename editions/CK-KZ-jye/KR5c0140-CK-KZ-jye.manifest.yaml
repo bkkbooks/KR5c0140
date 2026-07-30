@@ -26,7 +26,7 @@ assets:
   - {seq: 2, filename: KR5c0140_002-CK-KZ-jye.yaml, hash: 'sha256:39b1d0407b5897df3ab09cea2f7527dfd66d3eb8a892c254820557cace43b784'}
   - {seq: 3, filename: KR5c0140_003-CK-KZ-jye.yaml, hash: 'sha256:aec41b4e367bacfa23a203addcf0456a9d8fc0dd39a1da775c866e7293d2c7c4'}
   - {seq: 4, filename: KR5c0140_004-CK-KZ-jye.yaml, hash: 'sha256:63b102b990ae724d2cc983499c6df073fdc427ed18673923cee18a9f9d484ae6'}
-  - {seq: 5, filename: KR5c0140_005-CK-KZ-jye.yaml, hash: 'sha256:54974d5246d4d91ccfceb3d628bef6cb90c8f9c6c51f3d42e1a98669de88ac4c'}
+  - {seq: 5, filename: KR5c0140_005-CK-KZ-jye.yaml, hash: 'sha256:617a177ebace2596564cc33c844571eb144560f6546fddb35b9b8c02eaedb3f7'}
   - {seq: 6, filename: KR5c0140_006-CK-KZ-jye.yaml, hash: 'sha256:442c4336dd8410848dcdf10cb373f51fb35521732dbde62125e927ab4ecb74a3'}
   - {seq: 7, filename: KR5c0140_007-CK-KZ-jye.yaml, hash: 'sha256:818374ab2ccd4ecc153b330862b985fdc0b8588125974300723b55ca39fdcdaa'}
   - {seq: 8, filename: KR5c0140_008-CK-KZ-jye.yaml, hash: 'sha256:8dd5319ef3f41e181057ad7c9daf02608e91cc2ee2e27190c281fed255fc3281'}
@@ -40,7 +40,7 @@ assets:
   - {seq: 2, role: markers, filename: assets/KR5c0140_002-CK-KZ-jye.markers.yaml, hash: 'sha256:2bbe28c81c833fbcef74becb569b2ea7be422a56016609935d104587ce955f3c'}
   - {seq: 3, role: markers, filename: assets/KR5c0140_003-CK-KZ-jye.markers.yaml, hash: 'sha256:2df92e7c02a69b7b549760897d910fbb364b0dc019e4b23eb052a5a0547ae185'}
   - {seq: 4, role: markers, filename: assets/KR5c0140_004-CK-KZ-jye.markers.yaml, hash: 'sha256:ebcc1347b72dfb31e1cb36340b85575d1d870161abec40ab37cc96a7a809973c'}
-  - {seq: 5, role: markers, filename: assets/KR5c0140_005-CK-KZ-jye.markers.yaml, hash: 'sha256:290d499c444b5e6e22c3ac72735b6474602768f83dd64a185714a30c3559e7b9'}
+  - {seq: 5, role: markers, filename: assets/KR5c0140_005-CK-KZ-jye.markers.yaml, hash: 'sha256:b7537837f5240d894020b5bcc75f3181eba009080413b8eb0bcf2e75e2a78ba1'}
   - {seq: 6, role: markers, filename: assets/KR5c0140_006-CK-KZ-jye.markers.yaml, hash: 'sha256:1694c0a2f95c38cf1b3f3ecfa4ce29163d9e257ef5820df05f567c6772dc339a'}
   - {seq: 7, role: markers, filename: assets/KR5c0140_007-CK-KZ-jye.markers.yaml, hash: 'sha256:4fb6ac173113068bd395de192b6124b47e970206f962b8b7a0bc2f6ecbb3e39f'}
   - {seq: 8, role: markers, filename: assets/KR5c0140_008-CK-KZ-jye.markers.yaml, hash: 'sha256:7eb9ad5f88560f5225441e391f78dd6c40f20753ba76547917966b81ef7a411d'}
@@ -104,8 +104,8 @@ table_of_contents:
     marker_id: KR5c0140_CK-KZ-jye_005-h2
     span:
     - body
-    - 0
-    - 6298
+    - 262
+    - 6560
   label: 道德(此篇上問道德下反禮智雖前篇具明今更起問以其玄與故¶宜精審將成後學悟道之由)
   type: section
   level: 2
@@ -179,4 +179,4 @@ table_of_contents:
   label: 上禮
   type: section
   level: 2
-hash: sha256:18573c987e5a343e22e8fa0bb2dbed12fb92cb8ef72da3a419c95bf88882930e
+hash: sha256:28e41f29baaa2613197b743088a81cbb7cf9de39f2f0c6badc5364b8cc38b0f1
